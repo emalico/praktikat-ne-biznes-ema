@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f9fafb;
+  color: #1f2937;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 36%;
+  background: url("https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1000&q=80") center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  color: #ffffff;
+}
+
+.logo-container {
+  margin-top: 22vh;
+  background-color: rgba(0, 0, 0, 0.55);
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.logo-container img {
+  height: 75px;
+  width: auto;
+}
+
+.logo-container h1 {
+  font-size: 48px;
+  letter-spacing: 3px;
+}
+
+.photo-credit {
+  text-align: center;
+  font-size: 12px;
+}
+
+.photo-credit a {
+  color: #ffffff;
+}
+
+.form-section {
+  width: 64%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  padding: 32px 0;
+}
+
+.intro {
+  padding: 0 48px;
+  max-width: 700px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.intro p + p {
+  margin-top: 14px;
+}
+
+.form-card {
+  background-color: #ffffff;
+  padding: 24px 48px 32px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.form-card h3 {
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.inputs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(180px, 250px));
+  gap: 18px 50px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 4px;
+  color: #374151;
+}
+
+input {
+  height: 34px;
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.2);
+}
+
+input:required:invalid:not(:placeholder-shown),
+input[type="password"]:invalid:focus {
+  border-color: #dc2626;
+}
+
+.form-footer {
+  padding: 24px 48px 0;
+}
+
+input[type="submit"] {
+  width: fit-content;
+  height: auto;
+  background-color: #596d48;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 34px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #465738;
+}
+
+.login-link {
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #596d48;
+  font-weight: 700;
+  text-decoration: none;
+}
